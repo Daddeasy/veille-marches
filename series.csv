@@ -1766,6 +1766,7 @@ date,instrument,value,source
 2026-12-03,Euro Stoxx 50,6221.009766,yahoo:^STOXX50E
 2026-12-03,Fear & Greed crypto,13.000000,alternative.me:fng
 2026-12-03,KOSPI,5518.270000,yahoo:^KS11
+2026-12-03,Nasdaq 100,27610.990000,fred:NASDAQ100
 2026-12-03,Nikkei 225,61609.900000,yahoo:^N225
 2026-12-03,Or,3766.300049,yahoo:GC=F
 2026-12-03,Shanghai Comp.,3664.021000,yahoo:000001.SS
