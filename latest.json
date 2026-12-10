@@ -1,45 +1,44 @@
 {
   "date": "2026-12-09",
   "target_date": "2026-12-09",
-  "generated_at": "2026-12-10T10:02:24+00:00",
+  "generated_at": "2026-12-10T20:25:49+00:00",
   "eurusd": 1.088,
   "markets": {
     "S&P 500": {
-      "level": 7257.08,
-      "date": "2026-12-08",
+      "level": 7258.07,
+      "date": "2026-12-09",
       "ticker": "SPX",
       "ccy": "USD",
       "zone": "US",
       "kind": "index",
       "unit": "pct",
       "dec": 2,
-      "change": 0.4782,
-      "pct": 0.4782,
-      "change_from": "2026-12-07",
+      "change": 0.0136,
+      "pct": 0.0136,
+      "change_from": "2026-12-08",
       "change_days": 1,
-      "w1": -1.987,
-      "m1": -1.6237,
-      "m3": -5.427,
-      "ytd": 6.0124,
+      "w1": -1.9347,
+      "m1": -3.8659,
+      "m3": -4.9538,
+      "ytd": 6.0269,
       "hi52": 7818.9302,
       "lo52": 6343.72,
-      "pctile_1y": 46.2,
+      "pctile_1y": 2.5,
       "source": "fred:SP500",
       "basis": "cloture de seance",
-      "age_days": 2,
+      "age_days": 1,
       "crosscheck": {
         "comparable": true,
         "source": "yahoo:^GSPC",
-        "value": 7257.080078,
+        "value": 7258.069824,
         "divergence_pct": 0.0,
         "tolerance_pct": 2.0,
         "ok": true
       },
       "target_date": "2026-12-09",
-      "on_target": false,
-      "lag_days": 1,
-      "eur_level": 6670.110294,
-      "eur_pct": 0.1647
+      "on_target": true,
+      "eur_level": 6671.020221,
+      "eur_pct": -0.2999
     },
     "Nasdaq 100": {
       "level": 26852.44,
@@ -158,7 +157,7 @@
       "ignored_after_session": [
         "2026-12-10"
       ],
-      "source": "yahoo:^N225",
+      "source": "yahoo:^N225+meta",
       "basis": "cloture de seance",
       "age_days": 1,
       "target_date": "2026-12-09",
@@ -187,7 +186,7 @@
       "ignored_after_session": [
         "2026-12-10"
       ],
-      "source": "yahoo:000001.SS",
+      "source": "yahoo:000001.SS+meta",
       "basis": "cloture de seance",
       "age_days": 1,
       "target_date": "2026-12-09",
@@ -216,7 +215,7 @@
       "ignored_after_session": [
         "2026-12-10"
       ],
-      "source": "yahoo:^KS11",
+      "source": "yahoo:^KS11+meta",
       "basis": "cloture de seance",
       "age_days": 1,
       "target_date": "2026-12-09",
@@ -242,6 +241,9 @@
       "hi52": 1.1974,
       "lo52": 1.0801,
       "pctile_1y": 70.0,
+      "ignored_after_session": [
+        "2026-12-10"
+      ],
       "source": "ecb:EXR",
       "basis": "fixing BCE 14h15 CET",
       "age_days": 1,
@@ -276,6 +278,9 @@
       "hi52": 5.311,
       "lo52": 3.962,
       "pctile_1y": 91.3,
+      "ignored_after_session": [
+        "2026-12-10"
+      ],
       "source": "fred:DGS10+yahoo:^TNX",
       "basis": "H.15 en historique, cloture pour le dernier point",
       "age_days": 1,
@@ -373,7 +378,7 @@
       "ytd": 5.78,
       "hi52": 35.89,
       "lo52": 13.47,
-      "pctile_1y": 64.3,
+      "pctile_1y": 63.6,
       "ignored_after_session": [
         "2026-12-10"
       ],
@@ -541,16 +546,11 @@
       "Nasdaq 100",
       "Nikkei 225",
       "Or",
+      "S&P 500",
       "Shanghai Comp.",
       "VIX"
     ],
-    "off_target": [
-      [
-        "S&P 500",
-        "2026-12-08",
-        1
-      ]
-    ],
+    "off_target": [],
     "not_applicable": [],
     "ignored_after_session": [
       [
@@ -561,6 +561,12 @@
       ],
       [
         "10Y France",
+        [
+          "2026-12-10"
+        ]
+      ],
+      [
+        "10Y US",
         [
           "2026-12-10"
         ]
@@ -579,6 +585,12 @@
       ],
       [
         "CAC 40",
+        [
+          "2026-12-10"
+        ]
+      ],
+      [
+        "EUR/USD",
         [
           "2026-12-10"
         ]
