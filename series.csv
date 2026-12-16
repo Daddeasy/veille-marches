@@ -1783,6 +1783,7 @@ date,instrument,value,source
 2026-12-03,S&P 500,7405.980000,yahoo:^GSPC
 2026-12-03,Shanghai Comp.,3664.021000,yahoo:000001.SS
 2026-12-03,VIX,18.420000,fred:VIXCLS
+2026-12-04,10Y Allemagne,3.310000,bundesbank:DE10Y
 2026-12-04,10Y Allemagne,3.234500,cnbc:DE10Y-DE
 2026-12-04,10Y France,4.535000,cnbc:FR10Y-FR
 2026-12-04,10Y US,5.022000,fred:DGS10
@@ -1806,6 +1807,7 @@ date,instrument,value,source
 2026-12-05,Fear & Greed crypto,9.000000,alternative.me:fng
 2026-12-06,Bitcoin,46385.800000,kraken:XBTUSD
 2026-12-06,Fear & Greed crypto,8.000000,alternative.me:fng
+2026-12-07,10Y Allemagne,3.290000,bundesbank:DE10Y
 2026-12-07,10Y Allemagne,3.218000,cnbc:DE10Y-DE
 2026-12-07,10Y France,4.472000,cnbc:FR10Y-FR
 2026-12-07,10Y US,5.004000,fred:DGS10
@@ -1824,6 +1826,7 @@ date,instrument,value,source
 2026-12-07,S&P 500,7222.540000,yahoo:^GSPC
 2026-12-07,Shanghai Comp.,3600.621094,yahoo:000001.SS
 2026-12-07,VIX,23.260000,fred:VIXCLS
+2026-12-08,10Y Allemagne,3.280000,bundesbank:DE10Y
 2026-12-08,10Y Allemagne,3.177200,cnbc:DE10Y-DE
 2026-12-08,10Y France,4.457300,cnbc:FR10Y-FR
 2026-12-08,10Y US,5.004000,fred:DGS10
@@ -1842,6 +1845,7 @@ date,instrument,value,source
 2026-12-08,S&P 500,7257.080000,yahoo:^GSPC
 2026-12-08,Shanghai Comp.,3639.594971,yahoo:000001.SS
 2026-12-08,VIX,21.830000,fred:VIXCLS
+2026-12-09,10Y Allemagne,3.240000,bundesbank:DE10Y
 2026-12-09,10Y Allemagne,3.184400,cnbc:DE10Y-DE
 2026-12-09,10Y France,4.492400,cnbc:FR10Y-FR
 2026-12-09,10Y US,4.937000,fred:DGS10
@@ -1860,6 +1864,7 @@ date,instrument,value,source
 2026-12-09,S&P 500,7258.070000,yahoo:^GSPC
 2026-12-09,Shanghai Comp.,3635.071045,yahoo:000001.SS
 2026-12-09,VIX,20.730000,fred:VIXCLS
+2026-12-10,10Y Allemagne,3.240000,bundesbank:DE10Y
 2026-12-10,10Y Allemagne,3.148800,cnbc:DE10Y-DE
 2026-12-10,10Y France,4.469300,cnbc:FR10Y-FR
 2026-12-10,10Y US,4.929000,fred:DGS10
@@ -1877,6 +1882,7 @@ date,instrument,value,source
 2026-12-10,S&P 500,7046.569824,yahoo:^GSPC
 2026-12-10,Shanghai Comp.,3652.708008,yahoo:000001.SS
 2026-12-10,VIX,26.230000,fred:VIXCLS
+2026-12-11,10Y Allemagne,3.200000,bundesbank:DE10Y
 2026-12-11,10Y Allemagne,3.120700,cnbc:DE10Y-DE
 2026-12-11,10Y France,4.422300,cnbc:FR10Y-FR
 2026-12-11,10Y US,4.883000,fred:DGS10
@@ -1897,6 +1903,7 @@ date,instrument,value,source
 2026-12-12,Fear & Greed crypto,7.000000,alternative.me:fng
 2026-12-13,Bitcoin,47570.500000,kraken:XBTUSD
 2026-12-13,Fear & Greed crypto,7.000000,alternative.me:fng
+2026-12-14,10Y Allemagne,3.180000,bundesbank:DE10Y
 2026-12-14,10Y Allemagne,3.092900,cnbc:DE10Y-DE
 2026-12-14,10Y France,4.407600,cnbc:FR10Y-FR
 2026-12-14,10Y US,4.859000,fred:DGS10
@@ -1913,15 +1920,18 @@ date,instrument,value,source
 2026-12-14,S&P 500,6984.580078,yahoo:^GSPC
 2026-12-14,Shanghai Comp.,3632.585000,yahoo:000001.SS
 2026-12-14,VIX,24.610001,fred:VIXCLS
+2026-12-15,10Y Allemagne,3.170000,bundesbank:DE10Y
 2026-12-15,10Y Allemagne,3.109100,cnbc:DE10Y-DE
 2026-12-15,10Y France,4.407700,cnbc:FR10Y-FR
 2026-12-15,10Y US,4.839000,fred:DGS10
 2026-12-15,Bitcoin,44238.600000,kraken:XBTUSD
+2026-12-15,Brent,83.169998,yahoo:BZ=F
 2026-12-15,CAC 40,8124.020000,yahoo:^FCHI
 2026-12-15,EUR/USD,1.073300,ecb:EXR
 2026-12-15,Euro Stoxx 50,6008.300000,yahoo:^STOXX50E
 2026-12-15,Fear & Greed crypto,5.000000,alternative.me:fng
 2026-12-15,Nasdaq 100,25728.478516,yahoo:^NDX
+2026-12-15,Or,3738.100098,yahoo:GC=F
 2026-12-15,S&P 500,6893.459961,yahoo:^GSPC
 2026-12-15,Shanghai Comp.,3627.564000,yahoo:000001.SS
 2026-12-15,VIX,25.400000,fred:VIXCLS

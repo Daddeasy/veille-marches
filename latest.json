@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "target_date": "2026-12-15",
-  "generated_at": "2026-12-16T00:52:24+00:00",
+  "generated_at": "2026-12-16T09:40:56+00:00",
   "eurusd": 1.0733,
   "markets": {
     "S&P 500": {
@@ -24,7 +24,7 @@
       "hi52": 7818.9302,
       "lo52": 6343.7202,
       "pctile_1y": 86.5,
-      "source": "yahoo:^GSPC",
+      "source": "yahoo:^GSPC+meta",
       "basis": "cloture de seance",
       "fallback_notes": [
         "fred:SP500: TimeoutError"
@@ -55,7 +55,7 @@
       "hi52": 31224.6855,
       "lo52": 22953.3809,
       "pctile_1y": 51.6,
-      "source": "yahoo:^NDX",
+      "source": "yahoo:^NDX+meta",
       "basis": "cloture de seance",
       "fallback_notes": [
         "fred:NASDAQ100: TimeoutError"
@@ -86,7 +86,10 @@
       "hi52": 8726.03,
       "lo52": 7665.6201,
       "pctile_1y": 85.0,
-      "source": "yahoo:^FCHI+meta",
+      "ignored_after_session": [
+        "2026-12-16"
+      ],
+      "source": "yahoo:^FCHI",
       "basis": "cloture de seance",
       "age_days": 1,
       "target_date": "2026-12-15",
@@ -112,7 +115,10 @@
       "hi52": 6551.22,
       "lo52": 5501.2798,
       "pctile_1y": 78.2,
-      "source": "yahoo:^STOXX50E+meta",
+      "ignored_after_session": [
+        "2026-12-16"
+      ],
+      "source": "yahoo:^STOXX50E",
       "basis": "cloture de seance",
       "age_days": 1,
       "target_date": "2026-12-15",
@@ -168,7 +174,10 @@
       "hi52": 4242.5718,
       "lo52": 3476.47,
       "pctile_1y": 18.4,
-      "source": "yahoo:000001.SS+meta",
+      "ignored_after_session": [
+        "2026-12-16"
+      ],
+      "source": "yahoo:000001.SS",
       "basis": "cloture de seance",
       "age_days": 1,
       "target_date": "2026-12-15",
@@ -298,7 +307,7 @@
       "on_target": true
     },
     "10Y Allemagne": {
-      "level": 3.1091,
+      "level": 3.17,
       "date": "2026-12-15",
       "ticker": "DE10Y",
       "ccy": "%",
@@ -307,30 +316,23 @@
       "unit": "bp",
       "dec": 3,
       "note": "emprunt de reference via CNBC ; courbe Bundesbank en repli",
-      "change": 1.62,
+      "change": -1.0,
       "pct": null,
       "change_from": "2026-12-14",
       "change_days": 1,
-      "w1": -6.81,
-      "m1": -28.1,
-      "m3": -43.11,
-      "hi52": 3.6293,
-      "lo52": 3.0929,
-      "pctile_1y": 37.3,
-      "ignored_after_session": [
-        "2026-12-16"
+      "w1": -11.0,
+      "m1": -26.0,
+      "m3": -44.0,
+      "ytd": 23.0,
+      "hi52": 3.69,
+      "lo52": 2.73,
+      "pctile_1y": 35.3,
+      "source": "bundesbank:DE10Y",
+      "basis": "structure par termes Bundesbank a 10 ans",
+      "fallback_notes": [
+        "cnbc:DE10Y-DE: ValueError"
       ],
-      "source": "cnbc:DE10Y-DE",
-      "basis": "cloture de seance",
       "age_days": 1,
-      "crosscheck": {
-        "comparable": true,
-        "source": "bundesbank:DE10Y",
-        "value": 3.17,
-        "divergence_pct": 1.959,
-        "tolerance_pct": 6.0,
-        "ok": true
-      },
       "target_date": "2026-12-15",
       "on_target": true
     },
@@ -354,6 +356,9 @@
       "hi52": 35.89,
       "lo52": 13.47,
       "pctile_1y": 51.4,
+      "ignored_after_session": [
+        "2026-12-16"
+      ],
       "source": "fred:VIXCLS+yahoo:^VIX",
       "basis": "cloture de seance",
       "age_days": 1,
@@ -392,40 +397,39 @@
       "on_target": true
     },
     "Or": {
-      "level": 3683.0,
-      "date": "2026-12-14",
+      "level": 3738.1001,
+      "date": "2026-12-15",
       "ticker": "XAU",
       "ccy": "USD",
       "zone": "COM",
       "kind": "price",
       "unit": "pct",
       "dec": 2,
-      "change": -1.75,
-      "pct": -1.75,
-      "change_from": "2026-12-11",
-      "change_days": 3,
-      "w1": -2.6897,
-      "m1": -5.2629,
-      "m3": -14.9167,
-      "ytd": -15.1598,
+      "change": 1.4961,
+      "pct": 1.4961,
+      "change_from": "2026-12-14",
+      "change_days": 1,
+      "w1": -1.5538,
+      "m1": -3.8456,
+      "m3": -13.6079,
+      "ytd": -13.8905,
       "hi52": 5318.3999,
       "lo52": 3535.8,
-      "pctile_1y": 73.5,
+      "pctile_1y": 68.1,
       "ignored_after_session": [
         "2026-12-16"
       ],
       "source": "yahoo:GC=F",
       "basis": "reglement du contrat a terme",
-      "age_days": 2,
+      "age_days": 1,
       "target_date": "2026-12-15",
-      "on_target": false,
-      "lag_days": 1,
-      "eur_level": 3431.473027,
-      "eur_pct": -1.5547
+      "on_target": true,
+      "eur_level": 3482.810118,
+      "eur_pct": 1.6914
     },
     "Brent": {
-      "level": 84.74,
-      "date": "2026-12-14",
+      "level": 83.17,
+      "date": "2026-12-15",
       "ticker": "BRENT",
       "ccy": "USD",
       "zone": "COM",
@@ -433,17 +437,17 @@
       "unit": "pct",
       "dec": 2,
       "note": "contrat a terme du mois avant ; recoupe avec le comptant FRED",
-      "change": 2.3183,
-      "pct": 2.3183,
-      "change_from": "2026-12-11",
-      "change_days": 3,
-      "w1": -5.7292,
-      "m1": -11.8027,
-      "m3": -20.3796,
-      "ytd": 39.2605,
+      "change": -1.8527,
+      "pct": -1.8527,
+      "change_from": "2026-12-14",
+      "change_days": 1,
+      "w1": -8.3526,
+      "m1": -13.4367,
+      "m3": -23.3174,
+      "ytd": 36.6804,
       "hi52": 118.35,
       "lo52": 58.92,
-      "pctile_1y": 57.8,
+      "pctile_1y": 48.2,
       "ignored_after_session": [
         "2026-12-16"
       ],
@@ -452,12 +456,11 @@
       "fallback_notes": [
         "fred:DCOILBRENTEU: TimeoutError"
       ],
-      "age_days": 2,
+      "age_days": 1,
       "target_date": "2026-12-15",
-      "on_target": false,
-      "lag_days": 1,
-      "eur_level": 78.952763,
-      "eur_pct": 2.5136
+      "on_target": true,
+      "eur_level": 77.489984,
+      "eur_pct": -1.6574
     },
     "Bitcoin": {
       "level": 44238.6,
@@ -487,7 +490,12 @@
       "basis": "cloture 00h UTC",
       "age_days": 1,
       "crosscheck": {
-        "comparable": false
+        "comparable": true,
+        "source": "yahoo:BTC-USD",
+        "value": 44234.394531,
+        "divergence_pct": 0.01,
+        "tolerance_pct": 2.0,
+        "ok": true
       },
       "target_date": "2026-12-15",
       "on_target": true,
@@ -506,11 +514,13 @@
       "10Y France",
       "10Y US",
       "Bitcoin",
+      "Brent",
       "CAC 40",
       "EUR/USD",
       "Euro Stoxx 50",
       "Fear & Greed crypto",
       "Nasdaq 100",
+      "Or",
       "S&P 500",
       "Shanghai Comp.",
       "VIX"
@@ -525,26 +535,10 @@
         "KOSPI",
         "2026-12-14",
         1
-      ],
-      [
-        "Or",
-        "2026-12-14",
-        1
-      ],
-      [
-        "Brent",
-        "2026-12-14",
-        1
       ]
     ],
     "not_applicable": [],
     "ignored_after_session": [
-      [
-        "10Y Allemagne",
-        [
-          "2026-12-16"
-        ]
-      ],
       [
         "10Y France",
         [
@@ -559,6 +553,18 @@
       ],
       [
         "Brent",
+        [
+          "2026-12-16"
+        ]
+      ],
+      [
+        "CAC 40",
+        [
+          "2026-12-16"
+        ]
+      ],
+      [
+        "Euro Stoxx 50",
         [
           "2026-12-16"
         ]
@@ -583,6 +589,18 @@
       ],
       [
         "Or",
+        [
+          "2026-12-16"
+        ]
+      ],
+      [
+        "Shanghai Comp.",
+        [
+          "2026-12-16"
+        ]
+      ],
+      [
+        "VIX",
         [
           "2026-12-16"
         ]
