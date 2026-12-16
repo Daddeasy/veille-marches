@@ -1930,7 +1930,9 @@ date,instrument,value,source
 2026-12-15,EUR/USD,1.073300,ecb:EXR
 2026-12-15,Euro Stoxx 50,6008.300000,yahoo:^STOXX50E
 2026-12-15,Fear & Greed crypto,5.000000,alternative.me:fng
+2026-12-15,KOSPI,5010.040039,yahoo:^KS11
 2026-12-15,Nasdaq 100,25728.478516,yahoo:^NDX
+2026-12-15,Nikkei 225,58198.210938,yahoo:^N225
 2026-12-15,Or,3738.100098,yahoo:GC=F
 2026-12-15,S&P 500,6893.459961,yahoo:^GSPC
 2026-12-15,Shanghai Comp.,3627.564000,yahoo:000001.SS
