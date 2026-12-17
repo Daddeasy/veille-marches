@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "target_date": "2026-12-16",
-  "generated_at": "2026-12-17T01:59:56+00:00",
+  "generated_at": "2026-12-17T11:22:33+00:00",
   "eurusd": 1.0704,
   "markets": {
     "S&P 500": {
@@ -86,7 +86,10 @@
       "hi52": 8726.03,
       "lo52": 7665.6201,
       "pctile_1y": 87.9,
-      "source": "yahoo:^FCHI+meta",
+      "ignored_after_session": [
+        "2026-12-17"
+      ],
+      "source": "yahoo:^FCHI",
       "basis": "cloture de seance",
       "age_days": 1,
       "target_date": "2026-12-16",
@@ -112,101 +115,101 @@
       "hi52": 6551.22,
       "lo52": 5501.2798,
       "pctile_1y": 72.4,
-      "source": "yahoo:^STOXX50E+meta",
+      "ignored_after_session": [
+        "2026-12-17"
+      ],
+      "source": "yahoo:^STOXX50E",
       "basis": "cloture de seance",
       "age_days": 1,
       "target_date": "2026-12-16",
       "on_target": true
     },
     "Nikkei 225": {
-      "level": 58198.2109,
-      "date": "2026-12-15",
+      "level": 58033.1094,
+      "date": "2026-12-16",
       "ticker": "NKY",
       "ccy": "JPY",
       "zone": "JP",
       "kind": "index",
       "unit": "pct",
       "dec": 2,
-      "change": -0.8271,
-      "pct": -0.8271,
-      "change_from": "2026-12-14",
+      "change": -0.2837,
+      "pct": -0.2837,
+      "change_from": "2026-12-15",
       "change_days": 1,
-      "w1": -3.0229,
-      "m1": -4.8152,
-      "m3": -8.3263,
-      "ytd": 15.6115,
+      "w1": -2.2271,
+      "m1": -2.7302,
+      "m3": -9.214,
+      "ytd": 15.2835,
       "hi52": 72366.3438,
       "lo52": 49001.5,
-      "pctile_1y": 40.2,
+      "pctile_1y": 15.8,
       "ignored_after_session": [
         "2026-12-17"
       ],
       "source": "yahoo:^N225",
       "basis": "cloture de seance",
-      "age_days": 2,
+      "age_days": 1,
       "target_date": "2026-12-16",
-      "on_target": false,
-      "lag_days": 1
+      "on_target": true
     },
     "Shanghai Comp.": {
-      "level": 3627.564,
-      "date": "2026-12-15",
+      "level": 3622.1389,
+      "date": "2026-12-16",
       "ticker": "SHCOMP",
       "ccy": "CNY",
       "zone": "CN",
       "kind": "index",
       "unit": "pct",
       "dec": 2,
-      "change": -0.1382,
-      "pct": -0.1382,
-      "change_from": "2026-12-14",
+      "change": -0.1496,
+      "pct": -0.1496,
+      "change_from": "2026-12-15",
       "change_days": 1,
-      "w1": -0.3306,
-      "m1": -0.1868,
-      "m3": -6.1257,
-      "ytd": -8.5989,
+      "w1": -0.3558,
+      "m1": 0.5432,
+      "m3": -6.9242,
+      "ytd": -8.7356,
       "hi52": 4242.5718,
       "lo52": 3476.47,
-      "pctile_1y": 18.4,
+      "pctile_1y": 19.1,
       "ignored_after_session": [
         "2026-12-17"
       ],
       "source": "yahoo:000001.SS",
       "basis": "cloture de seance",
-      "age_days": 2,
+      "age_days": 1,
       "target_date": "2026-12-16",
-      "on_target": false,
-      "lag_days": 1
+      "on_target": true
     },
     "KOSPI": {
-      "level": 5010.04,
-      "date": "2026-12-15",
+      "level": 5039.6899,
+      "date": "2026-12-16",
       "ticker": "KOSPI",
       "ccy": "KRW",
       "zone": "KR",
       "kind": "index",
       "unit": "pct",
       "dec": 2,
-      "change": -2.362,
-      "pct": -2.362,
-      "change_from": "2026-12-14",
+      "change": 0.5918,
+      "pct": 0.5918,
+      "change_from": "2026-12-15",
       "change_days": 1,
-      "w1": -5.975,
-      "m1": -5.3017,
-      "m3": -24.4025,
-      "ytd": 18.8856,
+      "w1": -4.2044,
+      "m1": -1.1922,
+      "m3": -24.982,
+      "ytd": 19.5891,
       "hi52": 9114.5498,
       "lo52": 3994.51,
-      "pctile_1y": 60.6,
+      "pctile_1y": 19.3,
       "ignored_after_session": [
         "2026-12-17"
       ],
       "source": "yahoo:^KS11",
       "basis": "cloture de seance",
-      "age_days": 2,
+      "age_days": 1,
       "target_date": "2026-12-16",
-      "on_target": false,
-      "lag_days": 1
+      "on_target": true
     },
     "EUR/USD": {
       "level": 1.0704,
@@ -358,6 +361,9 @@
       "hi52": 35.89,
       "lo52": 13.47,
       "pctile_1y": 76.6,
+      "ignored_after_session": [
+        "2026-12-17"
+      ],
       "source": "fred:VIXCLS+yahoo:^VIX",
       "basis": "cloture de seance",
       "age_days": 1,
@@ -396,40 +402,39 @@
       "on_target": true
     },
     "Or": {
-      "level": 3738.1001,
-      "date": "2026-12-15",
+      "level": 3638.8,
+      "date": "2026-12-16",
       "ticker": "XAU",
       "ccy": "USD",
       "zone": "COM",
       "kind": "price",
       "unit": "pct",
       "dec": 2,
-      "change": 1.4961,
-      "pct": 1.4961,
-      "change_from": "2026-12-14",
+      "change": -2.6564,
+      "pct": -2.6564,
+      "change_from": "2026-12-15",
       "change_days": 1,
-      "w1": -1.5538,
-      "m1": -3.8456,
-      "m3": -13.6079,
-      "ytd": -13.8905,
+      "w1": -4.2874,
+      "m1": -5.5593,
+      "m3": -15.6025,
+      "ytd": -16.1779,
       "hi52": 5318.3999,
       "lo52": 3535.8,
-      "pctile_1y": 68.1,
+      "pctile_1y": 87.0,
       "ignored_after_session": [
         "2026-12-17"
       ],
       "source": "yahoo:GC=F",
       "basis": "reglement du contrat a terme",
-      "age_days": 2,
+      "age_days": 1,
       "target_date": "2026-12-16",
-      "on_target": false,
-      "lag_days": 1,
-      "eur_level": 3492.245983,
-      "eur_pct": 1.7663
+      "on_target": true,
+      "eur_level": 3399.476831,
+      "eur_pct": -2.3862
     },
     "Brent": {
-      "level": 83.17,
-      "date": "2026-12-15",
+      "level": 86.18,
+      "date": "2026-12-16",
       "ticker": "BRENT",
       "ccy": "USD",
       "zone": "COM",
@@ -437,17 +442,17 @@
       "unit": "pct",
       "dec": 2,
       "note": "contrat a terme du mois avant ; recoupe avec le comptant FRED",
-      "change": -1.8527,
-      "pct": -1.8527,
-      "change_from": "2026-12-14",
+      "change": 3.6191,
+      "pct": 3.6191,
+      "change_from": "2026-12-15",
       "change_days": 1,
-      "w1": -8.3526,
-      "m1": -13.4367,
-      "m3": -23.3174,
-      "ytd": 36.6804,
+      "w1": -3.9242,
+      "m1": -6.772,
+      "m3": -18.1188,
+      "ytd": 41.627,
       "hi52": 118.35,
       "lo52": 58.92,
-      "pctile_1y": 48.2,
+      "pctile_1y": 73.6,
       "ignored_after_session": [
         "2026-12-17"
       ],
@@ -456,12 +461,11 @@
       "fallback_notes": [
         "fred:DCOILBRENTEU: TimeoutError"
       ],
-      "age_days": 2,
+      "age_days": 1,
       "target_date": "2026-12-16",
-      "on_target": false,
-      "lag_days": 1,
-      "eur_level": 77.699925,
-      "eur_pct": -1.5825
+      "on_target": true,
+      "eur_level": 80.511958,
+      "eur_pct": 3.8893
     },
     "Bitcoin": {
       "level": 43980.8,
@@ -491,7 +495,12 @@
       "basis": "cloture 00h UTC",
       "age_days": 1,
       "crosscheck": {
-        "comparable": false
+        "comparable": true,
+        "source": "yahoo:BTC-USD",
+        "value": 43988.539062,
+        "divergence_pct": 0.018,
+        "tolerance_pct": 2.0,
+        "ok": true
       },
       "target_date": "2026-12-16",
       "on_target": true,
@@ -510,41 +519,20 @@
       "10Y France",
       "10Y US",
       "Bitcoin",
+      "Brent",
       "CAC 40",
       "EUR/USD",
       "Euro Stoxx 50",
       "Fear & Greed crypto",
+      "KOSPI",
       "Nasdaq 100",
+      "Nikkei 225",
+      "Or",
       "S&P 500",
+      "Shanghai Comp.",
       "VIX"
     ],
-    "off_target": [
-      [
-        "Nikkei 225",
-        "2026-12-15",
-        1
-      ],
-      [
-        "Shanghai Comp.",
-        "2026-12-15",
-        1
-      ],
-      [
-        "KOSPI",
-        "2026-12-15",
-        1
-      ],
-      [
-        "Or",
-        "2026-12-15",
-        1
-      ],
-      [
-        "Brent",
-        "2026-12-15",
-        1
-      ]
-    ],
+    "off_target": [],
     "not_applicable": [],
     "ignored_after_session": [
       [
@@ -567,6 +555,18 @@
       ],
       [
         "Brent",
+        [
+          "2026-12-17"
+        ]
+      ],
+      [
+        "CAC 40",
+        [
+          "2026-12-17"
+        ]
+      ],
+      [
+        "Euro Stoxx 50",
         [
           "2026-12-17"
         ]
@@ -597,6 +597,12 @@
       ],
       [
         "Shanghai Comp.",
+        [
+          "2026-12-17"
+        ]
+      ],
+      [
+        "VIX",
         [
           "2026-12-17"
         ]
