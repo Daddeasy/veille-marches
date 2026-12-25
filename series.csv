@@ -2056,6 +2056,8 @@ date,instrument,value,source
 2026-12-24,Fear & Greed crypto,13.000000,alternative.me:fng
 2026-12-24,KOSPI,5246.430000,yahoo:^KS11
 2026-12-24,Nasdaq 100,28003.511719,yahoo:^NDX
+2026-12-24,Nikkei 225,60615.390625,yahoo:^N225
 2026-12-24,Or,3646.699951,yahoo:GC=F
 2026-12-24,S&P 500,7430.930176,yahoo:^GSPC
+2026-12-24,Shanghai Comp.,3583.724121,yahoo:000001.SS
 2026-12-24,VIX,14.820000,fred:VIXCLS
