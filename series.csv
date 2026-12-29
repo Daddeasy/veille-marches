@@ -2067,3 +2067,23 @@ date,instrument,value,source
 2026-12-25,Fear & Greed crypto,15.000000,alternative.me:fng
 2026-12-25,Nikkei 225,60245.040000,yahoo:^N225
 2026-12-25,Shanghai Comp.,3557.737000,yahoo:000001.SS
+2026-12-26,Bitcoin,49298.100000,kraken:XBTUSD
+2026-12-26,Fear & Greed crypto,15.000000,alternative.me:fng
+2026-12-27,Bitcoin,49244.100000,kraken:XBTUSD
+2026-12-27,Fear & Greed crypto,16.000000,alternative.me:fng
+2026-12-28,10Y Allemagne,3.259400,cnbc:DE10Y-DE
+2026-12-28,10Y France,4.717900,cnbc:FR10Y-FR
+2026-12-28,10Y US,5.036000,fred:DGS10
+2026-12-28,Bitcoin,48968.400000,kraken:XBTUSD
+2026-12-28,Brent,90.150002,yahoo:BZ=F
+2026-12-28,CAC 40,8401.160156,yahoo:^FCHI
+2026-12-28,EUR/USD,1.067700,ecb:EXR
+2026-12-28,Euro Stoxx 50,6290.640137,yahoo:^STOXX50E
+2026-12-28,Fear & Greed crypto,13.000000,alternative.me:fng
+2026-12-28,KOSPI,5139.089844,yahoo:^KS11
+2026-12-28,Nasdaq 100,27924.634766,yahoo:^NDX
+2026-12-28,Nikkei 225,59947.269531,yahoo:^N225
+2026-12-28,Or,3603.100098,yahoo:GC=F
+2026-12-28,S&P 500,7418.970215,yahoo:^GSPC
+2026-12-28,Shanghai Comp.,3553.669922,yahoo:000001.SS
+2026-12-28,VIX,15.430000,fred:VIXCLS
