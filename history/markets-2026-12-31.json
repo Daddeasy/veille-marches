@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "target_date": "2026-12-31",
-  "generated_at": "2027-01-01T02:19:09+00:00",
+  "generated_at": "2027-01-01T13:20:31+00:00",
   "eurusd": 1.0585,
   "markets": {
     "S&P 500": {
@@ -86,7 +86,7 @@
       "hi52": 8726.03,
       "lo52": 7665.6201,
       "pctile_1y": 34.4,
-      "source": "yahoo:^FCHI+meta",
+      "source": "yahoo:^FCHI",
       "basis": "cloture de seance",
       "age_days": 1,
       "target_date": "2026-12-31",
@@ -165,7 +165,7 @@
       "hi52": 4242.5718,
       "lo52": 3476.47,
       "pctile_1y": 65.9,
-      "source": "yahoo:000001.SS+meta",
+      "source": "yahoo:000001.SS",
       "basis": "cloture de seance",
       "age_days": 1,
       "target_date": "2026-12-31",
@@ -278,6 +278,9 @@
       "hi52": 5.0796,
       "lo52": 3.68,
       "pctile_1y": 6.1,
+      "ignored_after_session": [
+        "2027-01-01"
+      ],
       "source": "cnbc:FR10Y-FR",
       "basis": "cloture de seance",
       "fallback_notes": [
@@ -464,7 +467,12 @@
       "basis": "cloture 00h UTC",
       "age_days": 1,
       "crosscheck": {
-        "comparable": false
+        "comparable": true,
+        "source": "yahoo:BTC-USD",
+        "value": 49323.1875,
+        "divergence_pct": 0.016,
+        "tolerance_pct": 2.0,
+        "ok": true
       },
       "target_date": "2026-12-31",
       "on_target": true,
@@ -513,6 +521,12 @@
     ],
     "not_applicable": [],
     "ignored_after_session": [
+      [
+        "10Y France",
+        [
+          "2027-01-01"
+        ]
+      ],
       [
         "Bitcoin",
         [
