@@ -2133,3 +2133,6 @@ date,instrument,value,source
 2026-12-31,S&P 500,7265.609863,yahoo:^GSPC
 2026-12-31,Shanghai Comp.,3610.971700,yahoo:000001.SS
 2026-12-31,VIX,17.690001,fred:VIXCLS
+2027-01-01,10Y France,4.727700,cnbc:FR10Y-FR
+2027-01-01,Bitcoin,47321.100000,kraken:XBTUSD
+2027-01-01,Fear & Greed crypto,19.000000,alternative.me:fng
